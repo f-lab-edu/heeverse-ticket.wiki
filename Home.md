@@ -8,4 +8,4 @@
 
 
 ## 화면 설계
-<img src="https://github.com/f-lab-edu/heeverse-ticket/assets/61870748/69d6fb45-d292-4dfa-8813-4d0a7aef4a04"  width="90%">
+<p align="center"><img src="https://github.com/f-lab-edu/heeverse-ticket/assets/61870748/69d6fb45-d292-4dfa-8813-4d0a7aef4a04"  width="90%"></p>
