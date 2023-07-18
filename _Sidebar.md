@@ -5,6 +5,7 @@
 <li><a href="https://github.com/f-lab-edu/heeverse-ticket/wiki/01.-Use-Case#%EC%98%88%EC%95%BD">Use Case</li>
 </ul>
 <h1>02.ERD</h1>
+<li><a href="https://github.com/f-lab-edu/heeverse-ticket/wiki/02.-ERD">ERD 설계</li>
 <h1>03.API 명세서</h1>
 <h1>04.ADR(의사결정문서)</h1>
 <h1>05.컨벤션</h1>
