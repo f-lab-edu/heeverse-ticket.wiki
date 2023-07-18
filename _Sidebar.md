@@ -2,7 +2,7 @@
 <h1>01.Use Case</h1>
 <ul>
 <li><a href="https://github.com/f-lab-edu/heeverse-ticket/wiki#%ED%99%94%EB%A9%B4-%EC%84%A4%EA%B3%84"> 화면 설계</li>
-<li><a href="https://github.com/f-lab-edu/heeverse-ticket/wiki/01.-Use-Case#%EC%98%88%EC%95%BD"></li>
+<li><a href="https://github.com/f-lab-edu/heeverse-ticket/wiki/01.-Use-Case#%EC%98%88%EC%95%BD">Use Case</li>
 </ul>
 <h1>02.ERD</h1>
 <h1>03.API 명세서</h1>
