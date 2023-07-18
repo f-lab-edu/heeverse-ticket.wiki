@@ -13,9 +13,12 @@
 <li><a href="https://github.com/f-lab-edu/heeverse-ticket/wiki/%5B01.-%EC%9D%98%EC%82%AC-%EA%B2%B0%EC%A0%95-%EB%AC%B8%EC%84%9C%5D-MySQL-timestamp-vs-datetime-%EC%84%A0%ED%83%9D">
 [01. ADR] 글로벌 서비스 시간 다루기 timestamp vs datetime
 </li>
-
 <li><a href="https://github.com/f-lab-edu/heeverse-ticket/wiki/%5B02.-ADR%5D-%EC%8A%A4%ED%94%84%EB%A7%81-%EB%B6%80%ED%8A%B8-%EB%B2%84%EC%A0%84-%EC%84%A0%ED%83%9D">
 [02. ADR] 스프링 부트 버전 선택
+</li>
+<li>
+<a href="https://github.com/f-lab-edu/heeverse-ticket/wiki/%5B03.-ADR%5D-JDK-%EB%B2%84%EC%A0%84-%EC%84%A0%ED%83%9D">
+[03. ADR] JDK 버전 선택
 </li>
 
 <h1>05.컨벤션</h1>
