@@ -23,5 +23,5 @@
 
 <h1>05.컨벤션</h1>
 <li><a href="https://github.com/f-lab-edu/heeverse-ticket/wiki/05.-%EC%BB%A8%EB%B2%A4%EC%85%98">컨벤션</li>
-<h1>06.Issue기록</h1>
+<h1>06.문제 해결 기록</h1>
 <h1>07.Study</h1>
