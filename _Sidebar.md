@@ -8,7 +8,7 @@
 <li><a href="https://github.com/f-lab-edu/heeverse-ticket/wiki/02.-ERD">ERD 설계</li>
 <h1>03.API 명세서</h1>
 <h1>04.ADR(의사결정문서)</h1>
-<li><a href="https://github.com/f-lab-edu/heeverse-ticket/wiki/%5B01.-%EC%9D%98%EC%82%AC-%EA%B2%B0%EC%A0%95-%EB%AC%B8%EC%84%9C%5D-MySQL-timestamp-vs-datetime-%EC%84%A0%ED%83%9D">[01. ADR] MySQL timestamp vs datetime 선택</li>
+<li><a href="https://github.com/f-lab-edu/heeverse-ticket/wiki/%5B01.-%EC%9D%98%EC%82%AC-%EA%B2%B0%EC%A0%95-%EB%AC%B8%EC%84%9C%5D-MySQL-timestamp-vs-datetime-%EC%84%A0%ED%83%9D">[01. ADR] 글로벌 서비스 시간 다루기 timestamp vs datetime</li>
 <h1>05.컨벤션</h1>
 <li><a href="https://github.com/f-lab-edu/heeverse-ticket/wiki/05.-%EC%BB%A8%EB%B2%A4%EC%85%98">컨벤션</li>
 <h1>06.Issue기록</h1>
